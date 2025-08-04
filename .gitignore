@@ -1,0 +1,10 @@
+# Node.js
+node_modules/
+.env                 # MUITO IMPORTANTE: Não suba suas variáveis de ambiente!
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store            # Mac specific
+build/               # Se você tiver alguma pasta de build/dist
+logs/                # Se você tiver uma pasta de logs
+coverage/            # Se você usar testes com cobertura
